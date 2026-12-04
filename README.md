@@ -121,6 +121,7 @@
 - [Sound On Sound](https://www.soundonsound.com/) – In-depth articles and reviews on audio engineering.
 - [AES E-Library](https://www.aes.org/e-lib/) – Research papers and technical articles on audio.
 - [Mastering The Mix Blog](https://www.masteringthemix.com/blogs/learn) – Practical guides on mixing and loudness.
+- [AudioTech News](https://audiotech.news/) – Free weekly newsletter on audio gear, software, research, and standards, with each item linked to primary sources.
 
 ### Courses
 - *Audio Engineering Fundamentals* – Introductory course covering recording and mixing basics.
