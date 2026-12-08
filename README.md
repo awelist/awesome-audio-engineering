@@ -89,6 +89,7 @@
 ## Acoustics & Room Analysis
 
 - [Room EQ Wizard (REW)](https://www.roomeqwizard.com/) – Acoustic measurement and room analysis software.
+- [StudioCalcs RT60 Calculator](https://studiocalcs.com/reverb-time-calculator) – Free browser tool for estimating room reverberation time from dimensions and surface absorption using the Sabine equation.
 - [Acoustic Treatment Guide](https://ethanwiner.com/acoustics.html) – Practical guide to studio acoustics and treatment.
 - [EASE](https://www.ada-acoustics.com/ease/) – Acoustic modeling software for venues and sound systems.
 - [CATT-Acoustic](https://www.catt.se/) – Room acoustics prediction and simulation tool.
