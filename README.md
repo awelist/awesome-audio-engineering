@@ -114,6 +114,7 @@
 ## Learning Resources
 
 ### Tutorials
+- [One Frame Apart](https://www.blackravenai.com/apps/circuit-quest/warm-ups/one-frame/) – Compare note onsets by ear and check the sample spacing with WAV files and Audacity labels.
 - [Produce Like A Pro](https://producelikeapro.com/) – Tutorials on recording, mixing, and production.
 - [Recording Revolution](https://www.recordingrevolution.com/) – Beginner-friendly audio engineering lessons.
 - [iZotope Learning](https://www.izotope.com/en/learn.html) – Educational resources for mixing and mastering.
