@@ -77,6 +77,7 @@
 - [Waves Audio](https://www.waves.com/) – Extensive collection of studio and live audio plugins.
 - [Slate Digital](https://slatedigital.com/) – Analog-modeled plugins and virtual mixing systems.
 - [TDR Nova](https://www.tokyodawn.net/tdr-nova/) – Free dynamic EQ plugin widely used in mixing.
+- [CutVocals.online](https://cutvocals.online) – Free browser vocal remover that separates a song into vocals and instrumental MP3 files locally, with no account required.
 
 ## Live Sound & Broadcasting
 
