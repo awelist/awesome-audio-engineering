@@ -77,6 +77,7 @@
 - [Waves Audio](https://www.waves.com/) – Extensive collection of studio and live audio plugins.
 - [Slate Digital](https://slatedigital.com/) – Analog-modeled plugins and virtual mixing systems.
 - [TDR Nova](https://www.tokyodawn.net/tdr-nova/) – Free dynamic EQ plugin widely used in mixing.
+- [SynapseKits EQ](https://synapsekits.com/plugins/synapse-eq) – Free 7-band parametric EQ plugin (VST3, AU, CLAP) with per-band Mid/Side, dynamic bands, band solo, and linear-phase mode.
 
 ## Live Sound & Broadcasting
 
