@@ -78,6 +78,7 @@
 - [Waves Audio](https://www.waves.com/) – Extensive collection of studio and live audio plugins.
 - [Slate Digital](https://slatedigital.com/) – Analog-modeled plugins and virtual mixing systems.
 - [TDR Nova](https://www.tokyodawn.net/tdr-nova/) – Free dynamic EQ plugin widely used in mixing.
+- [StemMIDI](https://stemmidi.com/) – Browser-based audio-to-MIDI converter for isolated recordings, with monophonic and polyphonic detection modes, adjustable pitch and timing settings, piano roll preview, and local Standard MIDI File export.
 
 ## Live Sound & Broadcasting
 
@@ -103,6 +104,7 @@
 - [Audacity](https://www.audacityteam.org/) – Open-source audio editor with analysis features.
 - [WaveSurfer](https://www.speech.kth.se/wavesurfer/) – Tool for sound visualization and speech analysis.
 - [Praat](https://www.fon.hum.uva.nl/praat/) – Software for phonetic analysis of speech.
+- [Music AI Analyzer](https://musicaianalyzer.com/) – Browser-based audio analysis tool for detecting BPM and musical key, displaying Camelot notation and waveforms, and generating optional AI-assisted breakdowns of genre, mood, instrumentation, vocal delivery, and arrangement.
 
 ## Hardware & Interfaces
 
