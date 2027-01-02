@@ -1,30 +1,31 @@
-# Awesome Audio Engineering [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Audio Engineering
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of tools, software, libraries, standards, hardware resources, workflows, and learning materials for **audio engineering**, covering recording, mixing, mastering, DSP, live sound, acoustics, and audio software development.
 
-## Contents
+## Table of Contents
 
-- [Foundations & Standards](#foundations--standards)
+- [Foundations & Standards](#foundations-standards)
 - [Digital Audio Workstations (DAWs)](#digital-audio-workstations-daws)
-- [Audio Plugins & Formats](#audio-plugins--formats)
+- [Audio Plugins & Formats](#audio-plugins-formats)
 - [Digital Signal Processing (DSP)](#digital-signal-processing-dsp)
-- [Audio Programming & Libraries](#audio-programming--libraries)
-- [Recording, Mixing & Mastering Tools](#recording-mixing--mastering-tools)
-- [Live Sound & Broadcasting](#live-sound--broadcasting)
-- [Acoustics & Room Analysis](#acoustics--room-analysis)
-- [Audio Measurement & Analysis](#audio-measurement--analysis)
-- [Hardware & Interfaces](#hardware--interfaces)
+- [Audio Programming & Libraries](#audio-programming-libraries)
+- [Recording, Mixing & Mastering Tools](#recording-mixing-mastering-tools)
+- [Live Sound & Broadcasting](#live-sound-broadcasting)
+- [Acoustics & Room Analysis](#acoustics-room-analysis)
+- [Audio Measurement & Analysis](#audio-measurement-analysis)
+- [Hardware & Interfaces](#hardware-interfaces)
 - [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
 - [Related Awesome Lists](#related-awesome-lists)
-  
+- [Contribute](#contribute)
+- [License](#license)
+
 ## Foundations & Standards
 
 - [AES (Audio Engineering Society)](https://www.aes.org/) – Professional organization defining audio standards and research.
@@ -78,6 +79,7 @@
 - [Slate Digital](https://slatedigital.com/) – Analog-modeled plugins and virtual mixing systems.
 - [TDR Nova](https://www.tokyodawn.net/tdr-nova/) – Free dynamic EQ plugin widely used in mixing.
 - [SynapseKits EQ](https://synapsekits.com/plugins/synapse-eq) – Free 7-band parametric EQ plugin (VST3, AU, CLAP) with per-band Mid/Side, dynamic bands, band solo, and linear-phase mode.
+- [StemMIDI](https://stemmidi.com/) – Browser-based audio-to-MIDI converter for isolated recordings, with monophonic and polyphonic detection modes, adjustable pitch and timing settings, piano roll preview, and local Standard MIDI File export.
 
 ## Live Sound & Broadcasting
 
@@ -103,6 +105,7 @@
 - [Audacity](https://www.audacityteam.org/) – Open-source audio editor with analysis features.
 - [WaveSurfer](https://www.speech.kth.se/wavesurfer/) – Tool for sound visualization and speech analysis.
 - [Praat](https://www.fon.hum.uva.nl/praat/) – Software for phonetic analysis of speech.
+- [Music AI Analyzer](https://musicaianalyzer.com/) – Browser-based audio analysis tool for detecting BPM and musical key, displaying Camelot notation and waveforms, and generating optional AI-assisted breakdowns of genre, mood, instrumentation, vocal delivery, and arrangement.
 
 ## Hardware & Interfaces
 
@@ -115,27 +118,30 @@
 ## Learning Resources
 
 ### Tutorials
+
 - [Produce Like A Pro](https://producelikeapro.com/) – Tutorials on recording, mixing, and production.
 - [Recording Revolution](https://www.recordingrevolution.com/) – Beginner-friendly audio engineering lessons.
 - [iZotope Learning](https://www.izotope.com/en/learn.html) – Educational resources for mixing and mastering.
 
 ### Guides
+
 - [Sound On Sound](https://www.soundonsound.com/) – In-depth articles and reviews on audio engineering.
 - [AES E-Library](https://www.aes.org/e-lib/) – Research papers and technical articles on audio.
 - [Mastering The Mix Blog](https://www.masteringthemix.com/blogs/learn) – Practical guides on mixing and loudness.
 - [AudioTech News](https://audiotech.news/) – Free weekly newsletter on audio gear, software, research, and standards, with each item linked to primary sources.
 
 ### Courses
+
 - *Audio Engineering Fundamentals* – Introductory course covering recording and mixing basics.
 - *Digital Signal Processing for Audio* – DSP-focused audio engineering curriculum.
 - *Live Sound Engineering* – Training for live audio systems and venue setups.
 
 ## Related Awesome Lists
 
-- [Awesome DSP](https://github.com/brandonhimpfen/awesome-dsp)
-- [Awesome Music Technology](https://github.com/brandonhimpfen/awesome-music-technology)
-- [Awesome Open Source Audio](https://github.com/brandonhimpfen/awesome-open-source-audio)
-- [Awesome Python](https://github.com/brandonhimpfen/awesome-python)
+- [Awesome DSP](https://github.com/awelist/awesome-dsp)
+- [Awesome Music Technology](https://github.com/awelist/awesome-music-technology)
+- [Awesome Open Source Audio](https://github.com/awelist/awesome-open-source-audio)
+- [Awesome Python](https://github.com/awelist/awesome-python)
 
 ## Contribute
 
@@ -145,4 +151,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
